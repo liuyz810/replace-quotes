@@ -1,0 +1,7 @@
+# 基础依赖
+python-docx>=0.8.11
+pypdf>=3.0.0
+reportlab>=3.6.0
+
+# Windows 专用（处理 .doc 文件）
+# pywin32>=227; platform_system=="Windows"

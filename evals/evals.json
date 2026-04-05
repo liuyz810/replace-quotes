@@ -1,0 +1,19 @@
+{
+  "skill_name": "replace-quotes",
+  "evals": [
+    {
+      "id": 1,
+      "eval_name": "basic-quote-replacement",
+      "prompt": "My document /tmp/test-quotes.md contains English quotes that need to be converted to Chinese quotes. Please use the replace-quotes skill to fix it. The file contains: 随着人工智能\"语音克隆\"技术的发展，声纹已成为\"数字智力资本\"。",
+      "expected_output": "All English quotes replaced with proper Chinese paired quotes",
+      "files": []
+    },
+    {
+      "id": 2,
+      "eval_name": "academic-paper-formatting",
+      "prompt": "I'm formatting my Chinese academic paper and need to standardize the quotation marks. The document is at /tmp/paper.md and contains mixed quotes like \"AI声音侵权案\" and \"可识别性\" that should use proper Chinese quotation marks.",
+      "expected_output": "Academic paper formatted with correct Chinese quotation marks",
+      "files": []
+    }
+  ]
+}
